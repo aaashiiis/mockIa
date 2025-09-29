@@ -1,4 +1,4 @@
-import Card from "./Componets/card";
+import Card from "./Componets/Card.jsx";
 
 function App() {
   return (
